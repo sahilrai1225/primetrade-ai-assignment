@@ -1,0 +1,9 @@
+ipykernel
+streamlit
+python-dotenv
+pandas
+numpy
+seaborn
+plotly
+matplotlib
+scikit-learn
